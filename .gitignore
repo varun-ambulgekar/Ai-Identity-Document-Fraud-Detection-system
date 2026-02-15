@@ -23,3 +23,5 @@ dist-ssr
 *.sln
 *.sw?
 yolov5x.pt
+yolov5x.pt
+instance/app.db
