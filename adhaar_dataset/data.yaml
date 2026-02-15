@@ -1,0 +1,13 @@
+train: ../../adhaar_dataset/train/images
+val: ../../adhaar_dataset/valid/images
+test: test/images
+
+nc: 5
+names: ['Photo', 'QR Code', 'Signature', 'Text', 'Hologram']
+
+roboflow:
+  workspace: jizo
+  project: aadhar-card-entity-detection
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/jizo/aadhar-card-entity-detection/dataset/1

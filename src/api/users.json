@@ -1,0 +1,7 @@
+{
+  "varun": {
+    "username": "varun",
+    "password": "scrypt:32768:8:1$vC6yvwJlMBvgGhcz$d8b39203ba3354cd946c7bfd93877f6cc3849e76f9067b9c994fdf83666be633dd7c3e26ff83f367f23a91e99b1ef00201121d5876a327edc192cb01c01e5150",
+    "email": "varun@gmail.com"
+  }
+}
